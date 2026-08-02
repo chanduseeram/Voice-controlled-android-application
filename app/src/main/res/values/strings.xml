@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Voice Control</string>
+    <string name="accessibility_service_description">
+        Voice Control App needs accessibility to perform actions on your phone using voice commands.
+    </string>
+    <string name="accessibility_disclosure">
+    AI Voice Control uses Android Accessibility Service to
+    perform touch actions on your screen based on your
+    voice commands.\n\nTHIS SERVICE WILL:\n
+    • Tap buttons you request by voice\n
+    • Scroll pages when you say scroll\n
+    • Type text you dictate\n
+    • Open apps you name\n
+    • Execute saved automation tasks\n\n
+    THIS SERVICE WILL NOT:\n
+    • Read your personal information\n
+    • Access your bank or payment information\n
+    • Record your screen content\n
+    • Send any screen data to servers\n
+    • Operate without your voice command\n\n
+    All actions are performed only in response to your
+    real-time voice instructions.
+</string>
+</resources>

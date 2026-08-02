@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#050510"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="How Voice Control Works"
+            android:textColor="#FFFFFF"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="4dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Quick basics before you begin — a full tutorial is always one tap away later"
+            android:textColor="#6C7AFF"
+            android:textSize="13sp"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Instruction rows -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginBottom="16dp">
+            <TextView android:layout_width="40dp" android:layout_height="40dp"
+                android:background="@drawable/icon_bg_blue" android:text="🎙️"
+                android:textSize="18sp" android:gravity="center"/>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:orientation="vertical"
+                android:layout_marginStart="14dp">
+                <TextView android:text="Tap the floating button" android:textColor="#FFFFFF"
+                    android:textSize="14sp" android:textStyle="bold"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                <TextView android:text="Turns listening on (green dot) or off (red dot)."
+                    android:textColor="#8A8AA0" android:textSize="12sp" android:layout_marginTop="2dp"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginBottom="16dp">
+            <TextView android:layout_width="40dp" android:layout_height="40dp"
+                android:background="@drawable/icon_bg_purple" android:text="✋"
+                android:textSize="18sp" android:gravity="center"/>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:orientation="vertical"
+                android:layout_marginStart="14dp">
+                <TextView android:text="Long-press the floating button" android:textColor="#FFFFFF"
+                    android:textSize="14sp" android:textStyle="bold"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                <TextView android:text="Opens pause, type-command, and stop options."
+                    android:textColor="#8A8AA0" android:textSize="12sp" android:layout_marginTop="2dp"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginBottom="16dp">
+            <TextView android:layout_width="40dp" android:layout_height="40dp"
+                android:background="@drawable/icon_bg_green" android:text="👆"
+                android:textSize="18sp" android:gravity="center"/>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:orientation="vertical"
+                android:layout_marginStart="14dp">
+                <TextView android:text="Say &quot;click [name]&quot;" android:textColor="#FFFFFF"
+                    android:textSize="14sp" android:textStyle="bold"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                <TextView android:text="Taps any button, icon or link with that name on screen."
+                    android:textColor="#8A8AA0" android:textSize="12sp" android:layout_marginTop="2dp"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginBottom="16dp">
+            <TextView android:layout_width="40dp" android:layout_height="40dp"
+                android:background="@drawable/icon_bg_orange" android:text="🧭"
+                android:textSize="18sp" android:gravity="center"/>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:orientation="vertical"
+                android:layout_marginStart="14dp">
+                <TextView android:text="Navigation &amp; scrolling" android:textColor="#FFFFFF"
+                    android:textSize="14sp" android:textStyle="bold"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                <TextView android:text="&quot;go back&quot;, &quot;go home&quot;, &quot;scroll down&quot;, &quot;swipe left&quot; and more."
+                    android:textColor="#8A8AA0" android:textSize="12sp" android:layout_marginTop="2dp"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginBottom="16dp">
+            <TextView android:layout_width="40dp" android:layout_height="40dp"
+                android:background="@drawable/icon_bg_blue" android:text="⏰"
+                android:textSize="18sp" android:gravity="center"/>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:orientation="vertical"
+                android:layout_marginStart="14dp">
+                <TextView android:text="Saved tasks" android:textColor="#FFFFFF"
+                    android:textSize="14sp" android:textStyle="bold"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                <TextView android:text="Save a chain of commands once, run it anytime by name, or schedule it."
+                    android:textColor="#8A8AA0" android:textSize="12sp" android:layout_marginTop="2dp"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginBottom="24dp">
+            <TextView android:layout_width="40dp" android:layout_height="40dp"
+                android:background="@drawable/icon_bg_purple" android:text="⚙️"
+                android:textSize="18sp" android:gravity="center"/>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:orientation="vertical"
+                android:layout_marginStart="14dp">
+                <TextView android:text="Shortcut settings" android:textColor="#FFFFFF"
+                    android:textSize="14sp" android:textStyle="bold"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                <TextView android:text="Gear icon on the main screen turns the floating button on/off anytime."
+                    android:textColor="#8A8AA0" android:textSize="12sp" android:layout_marginTop="2dp"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- AI Chatbot disclosure + mode choice -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            app:cardBackgroundColor="#0D0D1F"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="0dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="18dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="🤖 Built-in AI Chatbot"
+                    android:textColor="#FFFFFF"
+                    android:textSize="15sp"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:text="Stuck on a command? Ask the built-in chatbot — it only knows about this app, nothing else. Pick whichever suits you, you can switch anytime from the chat screen:"
+                    android:textColor="#8A8AA0"
+                    android:textSize="12sp"
+                    android:lineSpacingExtra="3dp"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="14dp">
+
+                    <Button
+                        android:id="@+id/btnAiOffline"
+                        android:layout_width="0dp"
+                        android:layout_height="46dp"
+                        android:layout_weight="1"
+                        android:layout_marginEnd="6dp"
+                        android:text="Offline\n(no internet)"
+                        android:textSize="11sp"
+                        android:textColor="#8A8AA0"
+                        android:background="@drawable/perm_card_bg"/>
+
+                    <Button
+                        android:id="@+id/btnAiOnline"
+                        android:layout_width="0dp"
+                        android:layout_height="46dp"
+                        android:layout_weight="1"
+                        android:layout_marginStart="6dp"
+                        android:text="Online\n(smarter, needs internet)"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:textColor="#FFFFFF"
+                        android:background="@drawable/btn_gradient"/>
+                </LinearLayout>
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <Button
+            android:id="@+id/btnContinue"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginBottom="24dp"
+            android:text="GOT IT — CONTINUE"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:background="@drawable/btn_gradient"/>
+
+    </LinearLayout>
+</ScrollView>
